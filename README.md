@@ -9,7 +9,7 @@ A [Paseo](https://paseo.sh) plugin that watches selected agent sessions and shut
 ## Install
 
 ```bash
-paseo plugin add git:nasus1263/paseo-session-watch
+paseo plugin add git:meng-two/paseo-session-watch
 ```
 
 Plugins must be enabled on the daemon (**Settings → Plugins → Enable plugins**). Requires a **Windows** daemon and Paseo `>=0.15.4`.

@@ -9,7 +9,7 @@
 ## 설치
 
 ```bash
-paseo plugin add git:nasus1263/paseo-session-watch
+paseo plugin add git:meng-two/paseo-session-watch
 ```
 
 데몬에서 플러그인이 켜져 있어야 한다(**Settings → Plugins → Enable plugins**). **Windows** 데몬, Paseo `>=0.15.4`.
